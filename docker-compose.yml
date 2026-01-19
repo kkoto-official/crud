@@ -32,7 +32,7 @@ services:
     ports:
       - "3001:3001"
     command: >
-      sh -c "npm run mig:run && npm run start:dev"
+      sh -c "npm install && npm run mig:run && npm run start:dev"
     volumes:
       - ./crud-back:/app
       - /app/node_modules
